@@ -25,6 +25,7 @@ export default new NativeFunction({
 
         while (i <= 10){
             channel.send(message as string)
+            i++
         }
 
         return this.success(`Result: ${message}`)

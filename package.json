@@ -1,0 +1,26 @@
+{
+  "name": "forgeplus",
+  "version": "1.0.0",
+  "description": "An extension for ForgeScript that adds utility functions like $sendThree, $sendMessageTo, $bulkDelete, $extendedUser, and $replyAll",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "docgen": "tsc && typedoc src/index.ts && node dist/docgen",
+    "commit": "npm run docgen && node dist/commit"
+  },
+  "keywords": [
+    "forgescript",
+    "botforge",
+    "extension",
+    "discord"
+  ],
+  "author": "",
+  "license": "GPL-3.0",
+  "devDependencies": {
+    "@tryforge/forgescript": "github:tryforge/ForgeScript#dev",
+    "@types/node": "^20.11.0",
+    "typedoc": "^0.28.20",
+    "typescript": "^5.3.0"
+  }
+}

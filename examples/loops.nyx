@@ -1,0 +1,14 @@
+# Loops
+print("Counting 1 to 5:")
+let i = 1
+while i <= 5 {
+    print(i)
+    i = i + 1
+}
+
+print("")
+print("For loop over list:")
+let fruits = ["apple", "banana", "cherry"]
+for fruit in fruits {
+    print("- " + fruit)
+}

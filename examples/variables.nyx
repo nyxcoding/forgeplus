@@ -1,0 +1,12 @@
+# Variables and types
+let name = "Nyxium"
+let version = 1
+let pi = 3.14159
+let active = true
+let nothing = none
+
+print("Language:", name)
+print("Version:", version)
+print("Pi:", pi)
+print("Active:", active)
+print("Nothing:", nothing)

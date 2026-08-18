@@ -1,0 +1,14 @@
+# Lists
+let numbers = [10, 20, 30, 40, 50]
+
+print("List:", numbers)
+print("First:", numbers[0])
+print("Last:", numbers[4])
+print("Length:", len(numbers))
+
+# String operations
+let text = "Hello, Nyxium!"
+print("Length:", len(text))
+print("Type:", type(text))
+print("As int:", str(42))
+print("Parsed:", int("123"))

@@ -17,6 +17,8 @@ Version 1.0.0
 | `$sendFifteen` | Sends something fifteen times | `$sendFifteen[Hello]` |
 | `$sendMinusThree` | Sends something minus three times | `$sendMinusThree` |
 | `$sendHundred` | Sends 100 messages | `$sendHundred[why did i make this]` |
+| `$eat` | Eat! | `$eat` |
+| `$£pound` | Shows your bank balance in the UK | `$£pound` |
 
 # SETUP
 To set up ForgePLUS, you need to run:

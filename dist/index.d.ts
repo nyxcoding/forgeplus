@@ -7,5 +7,7 @@ import sendTen from "./native/sendTen";
 import sendFifteen from "./native/sendFifteen";
 import sendMinusThree from "./native/sendMinusThree";
 import sendHundred from "./native/sendHundred";
-export { sendThree, sendMessageTo, bulkDelete, extendedUser, replyAll, sendTen, sendFifteen, sendMinusThree, sendHundred, };
+import eat from "./native/eat";
+import pound from "./native/pound";
+export { sendThree, sendMessageTo, bulkDelete, extendedUser, replyAll, sendTen, sendFifteen, sendMinusThree, sendHundred, eat, pound, };
 //# sourceMappingURL=index.d.ts.map

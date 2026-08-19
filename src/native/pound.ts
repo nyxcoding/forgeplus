@@ -1,7 +1,7 @@
 import { ArgType, NativeFunction } from "@tryforge/forgescript"
 
 export default new NativeFunction({
-    name: "$£pound",
+    name: "$pound",
     version: "1.0.0",
     unwrap: true,
     description: "Shows your bank balance in the UK",

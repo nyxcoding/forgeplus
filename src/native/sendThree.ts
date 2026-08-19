@@ -1,4 +1,4 @@
-import { ArgType, NativeFunction, Return } from "@tryforge/forgescript"
+import { ArgType, NativeFunction } from "@tryforge/forgescript"
 
 export default new NativeFunction({
     name: "$sendThree",
@@ -24,7 +24,7 @@ export default new NativeFunction({
 
         let i = 0;
 
-        while (i < 3){
+        while (i++ < 3){
             channel.send(msg1 as string)
         }
         return this.success()

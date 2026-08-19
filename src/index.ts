@@ -6,6 +6,7 @@ import replyAll from "./native/replyAll"
 import sendTen from "./native/sendTen"
 import sendFifteen from "./native/sendFifteen"
 import sendMinusThree from "./native/sendMinusThree"
+import sendHundred from "./native/sendHundred"
 
 export {
     sendThree,
@@ -15,5 +16,6 @@ export {
     replyAll,
     sendTen,
     sendFifteen,
-    sendMinusThree
+    sendMinusThree,
+    sendHundred,
 }

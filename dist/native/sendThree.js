@@ -23,7 +23,7 @@ exports.default = new forgescript_1.NativeFunction({
             return this.error("Invalid channel");
         }
         let i = 0;
-        while (i < 3) {
+        while (i++ < 3) {
             channel.send(msg1);
         }
         return this.success();

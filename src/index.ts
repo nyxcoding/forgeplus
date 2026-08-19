@@ -4,6 +4,8 @@ import bulkDelete from "./native/bulkDelete"
 import extendedUser from "./native/extendedUser"
 import replyAll from "./native/replyAll"
 import sendTen from "./native/sendTen"
+import sendFifteen from "./native/sendFifteen"
+import sendMinusThree from "./native/sendMinusThree"
 
 export {
     sendThree,
@@ -11,5 +13,7 @@ export {
     bulkDelete,
     extendedUser,
     replyAll,
-    sendTen
+    sendTen,
+    sendFifteen,
+    sendMinusThree
 }

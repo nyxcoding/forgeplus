@@ -22,18 +22,11 @@ exports.default = new forgescript_1.NativeFunction({
         if (!channel || !("send" in channel)) {
             return this.error("Invalid channel");
         }
-        channel.send(message);
-        channel.send(message);
-        channel.send(message);
-        channel.send(message);
-        channel.send(message);
-        channel.send(message);
-        channel.send(message);
-        channel.send(message);
-        channel.send(message);
-        channel.send(message);
-        channel.send(message);
-        return this.success(`Result: ${message}`);
+        let i = 0;
+        while (i++ < 10) {
+            channel.send(message);
+        }
+        return this.success();
     },
 });
 //# sourceMappingURL=sendTen.js.map

@@ -10,7 +10,7 @@ exports.default = new forgescript_1.NativeFunction({
     args: [
         {
             name: "messageIds",
-            description: "Message IDs separated by ;",
+            description: "Message IDs separated by ,",
             type: forgescript_1.ArgType.String,
             rest: false,
             required: true,
@@ -29,7 +29,7 @@ exports.default = new forgescript_1.NativeFunction({
         if (!channel || !("messages" in channel)) {
             return this.error("Invalid channel");
         }
-        const ids = messageIds.split(";").map(id => id.trim());
+        const ids = messageIds.split(",").map(id => id.trim());
         let repliedCount = 0;
         for (const id of ids) {
             try {

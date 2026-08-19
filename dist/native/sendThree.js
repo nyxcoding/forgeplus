@@ -22,10 +22,11 @@ exports.default = new forgescript_1.NativeFunction({
         if (!channel || !("send" in channel)) {
             return this.error("Invalid channel");
         }
-        channel.send(msg1);
-        channel.send(msg1);
-        channel.send(msg1);
-        return this.success("Sent three messages");
+        let i = 0;
+        while (i < 3) {
+            channel.send(msg1);
+        }
+        return this.success();
     },
 });
 //# sourceMappingURL=sendThree.js.map

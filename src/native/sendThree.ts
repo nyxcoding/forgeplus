@@ -22,10 +22,11 @@ export default new NativeFunction({
             return this.error("Invalid channel" as any)
         }
 
-        channel.send(msg1 as string)
-        channel.send(msg1 as string)
-        channel.send(msg1 as string)
+        let i = 0;
 
-        return this.success("${msg1}")
+        while (i < 3){
+            channel.send(msg1 as string)
+        }
+        return this.success()
     },
 })

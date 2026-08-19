@@ -14,10 +14,13 @@ Version 1.0.0
 | `$sendMessageTo` | Sends a message to a different channel | `$sendMessageTo[1,2,3;Hello]` |
 | `$extendedUser` | Gets extended info of a user | `$extendedUser` or `$extendedUser[123456789]` |
 | `$bulkDelete` | Deletes messages in bulk | `$bulkDelete[5]` |
+| `$sendFifteen` | Sends something fifteen times | `$sendFifteen[Hello]` |
 
 # SETUP
 To set up ForgePLUS, you need to run:
+```bash
 npm i https://github.com/nyxcoding/forgeplus
+```
 
 and in your index.ts/index.js file, you must have:
 ```javascript

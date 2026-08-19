@@ -10,7 +10,7 @@ exports.default = new forgescript_1.NativeFunction({
     args: [
         {
             name: "channels",
-            description: "Channel IDs separated by ;",
+            description: "Channel IDs separated by ,",
             type: forgescript_1.ArgType.String,
             rest: false,
             required: true,
@@ -29,7 +29,7 @@ exports.default = new forgescript_1.NativeFunction({
         if (!guild) {
             return this.error("This function can only be used in a server");
         }
-        const ids = channelIds.split(";").map(id => id.trim());
+        const ids = channelIds.split(",").map(id => id.trim());
         let sentCount = 0;
         for (const id of ids) {
             const channel = guild.channels.cache.get(id);

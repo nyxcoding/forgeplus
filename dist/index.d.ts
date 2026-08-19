@@ -4,5 +4,7 @@ import bulkDelete from "./native/bulkDelete";
 import extendedUser from "./native/extendedUser";
 import replyAll from "./native/replyAll";
 import sendTen from "./native/sendTen";
-export { sendThree, sendMessageTo, bulkDelete, extendedUser, replyAll, sendTen };
+import sendFifteen from "./native/sendFifteen";
+import sendMinusThree from "./native/sendMinusThree";
+export { sendThree, sendMessageTo, bulkDelete, extendedUser, replyAll, sendTen, sendFifteen, sendMinusThree };
 //# sourceMappingURL=index.d.ts.map

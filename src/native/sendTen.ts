@@ -21,13 +21,18 @@ export default new NativeFunction({
         if (!channel || !("send" in channel)) {
             return this.error("Invalid channel" as any)
         }
-        let i = 0;
-
-        while (i <= 10){
-            channel.send(message as string)
-            i++
-        }
-
+        channel.send(message as string)
+        channel.send(message as string)
+        channel.send(message as string)
+        channel.send(message as string)
+        channel.send(message as string)
+        channel.send(message as string)
+        channel.send(message as string)
+        channel.send(message as string)
+        channel.send(message as string)
+        channel.send(message as string)
+        channel.send(message as string)
+        
         return this.success(`Result: ${message}`)
     },
 })

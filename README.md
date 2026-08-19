@@ -16,6 +16,7 @@ Version 1.0.0
 | `$bulkDelete` | Deletes messages in bulk | `$bulkDelete[5]` |
 | `$sendFifteen` | Sends something fifteen times | `$sendFifteen[Hello]` |
 | `$sendMinusThree` | Sends something minus three times | `$sendMinusThree` |
+| `$sendHundred` | Sends 100 messages | `$sendHundred[why did i make this]` |
 
 # SETUP
 To set up ForgePLUS, you need to run:

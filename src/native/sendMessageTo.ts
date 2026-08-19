@@ -9,7 +9,7 @@ export default new NativeFunction({
     args: [
         {
             name: "channels",
-            description: "Channel IDs separated by ;",
+            description: "Channel IDs separated by ,",
             type: ArgType.String,
             rest: false,
             required: true,
@@ -29,7 +29,7 @@ export default new NativeFunction({
             return this.error("This function can only be used in a server" as any)
         }
 
-        const ids = (channelIds as string).split(";").map(id => id.trim())
+        const ids = (channelIds as string).split(",").map(id => id.trim())
         let sentCount = 0
 
         for (const id of ids) {

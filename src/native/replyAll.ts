@@ -9,7 +9,7 @@ export default new NativeFunction({
     args: [
         {
             name: "messageIds",
-            description: "Message IDs separated by ;",
+            description: "Message IDs separated by ,",
             type: ArgType.String,
             rest: false,
             required: true,
@@ -29,7 +29,7 @@ export default new NativeFunction({
             return this.error("Invalid channel" as any)
         }
 
-        const ids = (messageIds as string).split(";").map(id => id.trim())
+        const ids = (messageIds as string).split(",").map(id => id.trim())
         let repliedCount = 0
 
         for (const id of ids) {

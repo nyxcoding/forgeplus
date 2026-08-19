@@ -26,6 +26,6 @@ export default new NativeFunction({
         channel.send(msg1 as string)
         channel.send(msg1 as string)
 
-        return this.success("Sent three messages")
+        return this.success("${msg1}")
     },
 })

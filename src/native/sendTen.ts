@@ -31,8 +31,7 @@ export default new NativeFunction({
         channel.send(message as string)
         channel.send(message as string)
         channel.send(message as string)
-        channel.send(message as string)
         
-        return this.success(`Result: ${message}`)
+        return this.success(`${message}`)
     },
 })

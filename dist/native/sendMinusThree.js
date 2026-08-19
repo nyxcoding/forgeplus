@@ -6,6 +6,7 @@ exports.default = new forgescript_1.NativeFunction({
     version: "1.0.0",
     description: "Sends negative one messages?",
     unwrap: true,
+    args: [],
     output: forgescript_1.ArgType.String,
     brackets: false,
     async execute(ctx) {

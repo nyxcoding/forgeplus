@@ -5,6 +5,7 @@ export default new NativeFunction({
     version: "1.0.0",
     description: "Sends negative one messages?",
     unwrap: true,
+    args: [],
     output: ArgType.String,
     brackets: false,
     async execute(ctx){

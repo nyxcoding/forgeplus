@@ -5,6 +5,7 @@ export default new NativeFunction({
     version: "1.0.0",
     unwrap: true,
     description: "Shows your bank balance in the UK",
+    args: [],
     output: ArgType.String,
     execute(ctx){
         const channel = ctx.channel

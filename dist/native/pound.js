@@ -6,6 +6,7 @@ exports.default = new forgescript_1.NativeFunction({
     version: "1.0.0",
     unwrap: true,
     description: "Shows your bank balance in the UK",
+    args: [],
     output: forgescript_1.ArgType.String,
     execute(ctx) {
         const channel = ctx.channel;
